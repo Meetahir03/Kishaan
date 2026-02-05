@@ -1,0 +1,88 @@
+dashboard=marketwise_price_arrival&date=2026-02-06&group=[100000]&commodity=[100001]&variety=100021&state=100006&district=[100007]&market=[100009]&grades=[4]&limit=10&format=json
+
+Request URL
+https://api.agmarknet.gov.in/v1/dashboard-data/?dashboard=marketwise_price_arrival&date=2026-02-06&group=[100000]&commodity=[100001]&variety=100021&state=100006&district=[100007]&market=[100009]&grades=[4]&limit=10&format=json
+Request Method
+GET
+Status Code
+200 OK
+Remote Address
+[64:ff9b::225d:6295]:443
+Referrer Policy
+strict-origin-when-cross-origin
+access-control-allow-headers
+Content-Type, Authorization
+access-control-allow-methods
+GET, POST, PUT, DELETE,PATCH
+access-control-allow-origin
+https://agmarknet.gov.in
+allow
+GET, OPTIONS
+cache-control
+no-store, no-cache, must-revalidate, max-age=0
+content-language
+en
+content-length
+4000
+content-security-policy
+upgrade-insecure-requests
+content-type
+application/json
+cross-origin-opener-policy
+same-origin
+date
+Thu, 05 Feb 2026 20:25:00 GMT
+expires
+0
+permissions-policy
+geolocation=(); midi=(); notifications=();
+pragma
+no-cache
+referrer-policy
+no-referrer-when-downgrade
+strict-transport-security
+max-age=31536000;
+vary
+Accept-Language, Cookie
+via
+1.1 google
+x-content-type-options
+nosniff
+x-frame-options
+SAMEORIGIN
+x-xss-protection
+1; mode=block
+:authority
+api.agmarknet.gov.in
+:method
+GET
+:path
+/v1/dashboard-data/?dashboard=marketwise_price_arrival&date=2026-02-06&group=[100000]&commodity=[100001]&variety=100021&state=100006&district=[100007]&market=[100009]&grades=[4]&limit=10&format=json
+:scheme
+https
+accept
+application/json, text/plain, */*
+accept-encoding
+gzip, deflate, br, zstd
+accept-language
+en-IN,en;q=0.9,en-GB;q=0.8,en-US;q=0.7,hi;q=0.6,gu;q=0.5
+origin
+https://agmarknet.gov.in
+priority
+u=1, i
+referer
+https://agmarknet.gov.in/
+sec-ch-ua
+"Not(A:Brand";v="8", "Chromium";v="144", "Google Chrome";v="144"
+sec-ch-ua-mobile
+?0
+sec-ch-ua-platform
+"Windows"
+sec-fetch-dest
+empty
+sec-fetch-mode
+cors
+sec-fetch-site
+same-site
+user-agent
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
